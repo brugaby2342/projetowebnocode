@@ -15,7 +15,7 @@
 ---
 
 ## 🔗 Links        
-- **📱 Aplicação ao Vivo (Demo):** https://culinaria-catarinense.webflow.io/
+- **📱 Aplicação:** https://culinaria-catarinense.webflow.io/
 - **🎥 Vídeo Pitch:** [COLE O LINK DO SEU VÍDEO AQUI]
 
 ---
