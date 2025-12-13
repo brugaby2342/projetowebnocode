@@ -15,7 +15,7 @@
 ---
 
 ## 🔗 Links        
-- **📱 Aplicação:** https://culinaria-catarinense.webflow.io/
+- **📱 Aplicação ao Vivo (Demo):** https://culinaria-catarinense.webflow.io/
 - **🎥 Vídeo Pitch:** [COLE O LINK DO SEU VÍDEO AQUI]
 
 ---
@@ -66,9 +66,17 @@ https://maps.app.goo.gl/4tBmsMrTqHdqts7fA
 
 ## 📸 Screenshots
 
+<img width="1878" height="905" alt="Print1" src="https://github.com/user-attachments/assets/a112ae34-f06a-4e6c-b1f9-e9de86562fa9" />
+
+<img width="1889" height="896" alt="Print2" src="https://github.com/user-attachments/assets/cf7fc07d-979d-4d3d-99fc-278407945299" />
+
+<img width="1349" height="805" alt="Print3" src="https://github.com/user-attachments/assets/8db77f3e-7752-48c6-9ecf-a48aff4191c2" />
+
+<img width="1400" height="876" alt="Print4" src="https://github.com/user-attachments/assets/ba93cdc5-88e2-49d7-9549-9bf7b11b6515" />
+
 ---
 
-## 📝 Licença e Autoria
+## 📝 Autoria
 Desenvolvido por Bruna Gabriela Ribeiro Sartor como parte da avaliação acadêmica.
 
 
